@@ -1,0 +1,11 @@
+# 复制本文件为 config.yaml，再填入自己的密钥。
+# base_url 使用厂商提供的 OpenAI 兼容 API 地址，不要在此拼接 /chat/completions。
+base_url: "https://api.deepseek.com"
+api_key: "sk-请替换为你的密钥"
+model: "deepseek-chat"
+
+# 历史估算 token 数超过该值时压缩中间段；默认 30000。
+compact_threshold: 30000
+
+# 单轮用户输入内最多允许的工具调用轮数，超过后熔断；默认 10。
+max_rounds: 10
